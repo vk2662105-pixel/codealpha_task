@@ -1,5 +1,5 @@
 def chatbot():
-    print(" BASIC CHATBOT ")
+    print(" CHATBOT ")
     print("Type 'bye' to exit.\n")
 
     while True:
